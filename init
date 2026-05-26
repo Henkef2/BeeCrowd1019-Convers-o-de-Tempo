@@ -1,0 +1,23 @@
+import java.io.IOException;
+import java.util.Scanner;
+
+public class Main {
+ 
+    public static void main(String[] args) { 
+
+        Locale.setDefault(Locale.US);
+        Scanner input = new Scanner(System.in);
+
+        int totalSegundos = input.nextInt();   //recebe o total de segundos
+        int horas = totalSegundos / 3600;  //converte o total de segundos em horas
+        int minutos = (totalSegundos % 3600) / 60;   //converte o total de segundos em horas, depois % desconsidera as horas e divide o que resto por 60 para achar os minutos
+	int segundos = totalSegundos % 60;   //converte o totalSegundos em segundos (/60), usa o % no meio do cálculo desconsiderar o que passa dos segundos
+					
+
+	//System.out.printf("%02d:%02d:%02d%n", horas, minutos, segundos); //utiliza o %02d para mostrar 2 casas decimais e utiliza o : para separar
+
+//Ou tbm pode ser
+  System.out.println(horas + ":" + minutos + ":" + segundos);
+ input.close();
+    }
+}
